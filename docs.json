@@ -1,0 +1,77 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Shopjar",
+  "colors": {
+    "primary": "#4F46E5",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": [
+          "index",
+          "installation",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Referral program",
+        "pages": [
+          "referral/reward-rules",
+          "referral/links-codes",
+          "referral/widgets-pages",
+          "referral/invites-fraud",
+          "referral/analytics"
+        ]
+      },
+      {
+        "group": "Affiliate program",
+        "pages": [
+          "affiliate/applications-signup",
+          "affiliate/commissions",
+          "affiliate/links-coupons",
+          "affiliate/payouts",
+          "affiliate/analytics"
+        ]
+      },
+      {
+        "group": "Members & portal",
+        "pages": [
+          "members",
+          "member-portal"
+        ]
+      },
+      {
+        "group": "Emails",
+        "pages": [
+          "emails/notifications",
+          "emails/custom-domain"
+        ]
+      },
+      {
+        "group": "Settings & billing",
+        "pages": [
+          "settings",
+          "integrations",
+          "integrations/klaviyo",
+          "integrations/shopify-flow",
+          "billing"
+        ]
+      },
+      {
+        "group": "Help",
+        "pages": [
+          "troubleshooting"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "website": "https://apps.shopify.com/referral-and-affiliates"
+    }
+  }
+}
